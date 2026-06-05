@@ -1,0 +1,20 @@
+# Sparki SEO Blogger - Python Dependencies
+# Install: pip install -r requirements.txt
+# Optional dev tools: ffmpeg + yt-dlp (install via system package manager)
+
+# Video downloading
+yt-dlp>=2024.0.0
+
+# Google Cloud (Vertex AI + GCS)
+google-cloud-storage>=2.16.0
+google-cloud-aiplatform>=1.38.0
+google-genai>=1.0.0
+
+# CMS
+contentful>=2.0.0
+
+# Image processing (cover stitching, frame extraction)
+Pillow>=10.0.0
+
+# HTTP
+requests>=2.31.0
